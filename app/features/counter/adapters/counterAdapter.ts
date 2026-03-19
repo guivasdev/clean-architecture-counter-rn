@@ -1,6 +1,6 @@
 // adapters/counterAdapter.ts
 import { Counter } from "../entities";
-import { CounterInteractor } from "../useCases/counterInteraction";
+import { CounterInteractor } from "../useCases/CounterInteraction";
 
 export function incrementAdapter(currentValue: number) {
     const interactor = new CounterInteractor(currentValue);

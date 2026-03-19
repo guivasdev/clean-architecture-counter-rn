@@ -1,1 +1,1 @@
-export { Counter } from '../entities/counter';
+export { Counter } from '../entities/Counter';
